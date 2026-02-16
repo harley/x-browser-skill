@@ -1,0 +1,15 @@
+{
+  "name": "x-browser-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CDP-based X/Twitter extraction scripts using existing Chromium session",
+  "main": "index.js",
+  "scripts": {
+    "timeline": "node scripts/timeline.js",
+    "profile": "node scripts/profile.js",
+    "search": "node scripts/search.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.2.0"
+  }
+}
